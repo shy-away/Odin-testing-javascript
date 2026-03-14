@@ -8,7 +8,8 @@
     "watchCapitalize": "jest --watch capitalize/*.js",
     "watchReverseString": "jest --watch reverseString/*.js",
     "watchCalculator": "jest --watch calculator/*.js",
-    "watchCaesarCipher": "jest --watch caesarCipher/*.js"
+    "watchCaesarCipher": "jest --watch caesarCipher/*.js",
+    "watchAnalyzeArray": "jest --watch analyzeArray/*.js"
   },
   "keywords": [],
   "author": "",
