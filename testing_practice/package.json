@@ -5,7 +5,8 @@
   "main": "index.js",
   "scripts": {
     "test": "jest",
-    "watchCapitalize": "jest --watch capitalize/*.js"
+    "watchCapitalize": "jest --watch capitalize/*.js",
+    "watchReverseString": "jest --watch reverseString/*.js"
   },
   "keywords": [],
   "author": "",
