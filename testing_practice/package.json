@@ -6,7 +6,8 @@
   "scripts": {
     "test": "jest",
     "watchCapitalize": "jest --watch capitalize/*.js",
-    "watchReverseString": "jest --watch reverseString/*.js"
+    "watchReverseString": "jest --watch reverseString/*.js",
+    "watchCalculator": "jest --watch calculator/*.js"
   },
   "keywords": [],
   "author": "",
